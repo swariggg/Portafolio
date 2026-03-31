@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio">
+    <title>Ariana Remache | Portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<header class="header">
+    <div class="container header-flex">
+        <div class="logo">
+            <h1>Ariana Remache</h1>
+            <p class="tagline">Estudiante de Ingeniería en Sistemas</p>
+        </div>
+        <nav aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section id="inicio" class="section about" aria-labelledby="titulo-sobre-mi">
+    <div class="container about-grid">
+        <div class="about-text">
+            <h2 id="titulo-sobre-mi">Sobre mí</h2>
+            <p><span class="highlight">Estudiante de Ingeniería en Sistemas</span> en la Universidad Internacional del Ecuador. Mi enfoque actual es el desarrollo web y la ciberseguridad.</p>
+            <div class="about-buttons">
+                <a href="#proyectos" class="btn primary">Ver proyectos</a>
+                <a href="#contacto" class="btn outline">Contacto</a>
+            </div>
+        </div>
+        <div class="about-img">
+            <img src="/imagenes/avatar-mujer.webp" alt="Foto de Ariana Remache" loading="lazy">
+        </div>
+    </div>
+</section>
+<section id="habilidades" class="section" aria-labelledby="titulo-habilidades">
+    <div class="container">
+        <h2 id="titulo-habilidades">Habilidades</h2>
+        <div class="skills-grid">
+            <article class="card">
+                <i class="fas fa-code" aria-hidden="true"></i>
+                <h3>Frontend</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                </ul>
+            </article>
+            <article class="card">
+                <i class="fas fa-database" aria-hidden="true"></i>
+                <h3>Backend</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>Golang</li>
+                    <li>SQL</li>
+                </ul>
+            </article>
+        </div>
+    </div>
+</section>
+<section id="proyectos" class="section" aria-labelledby="titulo-proyectos">
+    <div class="container">
+        <h2 id="titulo-proyectos">Proyectos</h2>
+        <div class="projects-grid">
+            <article class="card">
+                <img src="/imagenes/images.webp" alt="Sistema de inventario en Golang" loading="lazy">
+                <h3>Inventario en Golang</h3>
+                <p>Sistema de inventario desarrollado en equipo.</p>
+                <a href="https://github.com/swariggg/Proyecto_Inventario.git" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github" aria-hidden="true"></i> Ver código
+                </a>
+            </article>
+            <article class="card">
+                <img src="/imagenes/maxresdefault.webp" alt="Juego del ahorcado en Python" loading="lazy">
+                <h3>Juego básico en Python</h3>
+                <p>Juego el "ahorcado" diseñado con conocimientos básicos</p>
+                <a href="https://github.com/swariggg/Juego_Ahorcado_PY.git" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github" aria-hidden="true"></i> Ver código
+                </a>
+            </article>
+        </div>
+    </div>
+</section>
+<section id="contacto" class="section" aria-labelledby="titulo-contacto">
+    <div class="container">
+        <h2 id="titulo-contacto">Contacto</h2>
+        <ul class="contact-list">
+            <li>
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <a href="mailto:arianarvsa@gmail.com">arianarvsa@gmail.com</a>
+            </li>
+            <li>
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <a href="tel:+593992723684">+593 992723684</a>
+            </li>
+            <li>
+                <i class="fab fa-github" aria-hidden="true"></i>
+                <a href="https://github.com/swariggg" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+        </ul>
+    </div>
+</section>
+</main>
+<footer class="footer">
+    <p>© 2026 Ariana Remache</p>
+</footer>
+</body>
+</html>
